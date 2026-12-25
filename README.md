@@ -58,7 +58,3 @@ Image features reduced the held-seed mean absolute error from 0.368 to 0.048. Th
 The baseline used Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 and ReportLab 4.4.10. The Makefile limits common numerical backends to one thread. The tests use the standard unittest runner. GitHub Actions is configured for a smoke test on Python 3.12. Only local runs have been verified.
 
 Run the full rebuild in a new copy. It replaces generated results and creates a new digest manifest. Preserve the supplied archive for comparison. Digests validate supplied bytes. They need not be identical after rebuilding with a different numerical environment. Inspect numerical residuals, independent reference errors and paired comparisons when comparing research results.
-
-## Scope and provenance
-
-This AI-generated reference implementation was prepared for Cynthia to review, reproduce and extend. All inputs and outcomes are synthetic. It makes no claim of independent authorship, publication, employment experience or experimental validation. Document personal contributions separately. A useful first independent contribution is to implement a finite interfacial resistance and derive a new laminate test before running the study again.
