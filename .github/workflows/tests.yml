@@ -1,0 +1,17 @@
+name: Physics and inference checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: make test quick figures
+      - run: python -m therm --size 16 --family layered --contrast 8
+      - run: if test -d fields; then make verify; fi

@@ -1,0 +1,3 @@
+*.py text eol=lf
+*.npz binary linguist-generated=true
+results/*.csv text eol=lf linguist-generated=true
